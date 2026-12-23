@@ -1,0 +1,101 @@
+{
+ "id": "fu",
+ "label": "燃油",
+ "days": [
+  {
+   "date": "2026-12-09",
+   "close": 4032.0,
+   "call_wall": 4301.7,
+   "put_wall": 3800.4,
+   "zero_gamma": 3953.32,
+   "net_gex": 404923234.59
+  },
+  {
+   "date": "2026-12-10",
+   "close": 3975.0,
+   "call_wall": 4315.1,
+   "put_wall": 3800.83,
+   "zero_gamma": 3957.23,
+   "net_gex": 90977223.6
+  },
+  {
+   "date": "2026-12-11",
+   "close": 3766.0,
+   "call_wall": 4003.09,
+   "put_wall": 3498.19,
+   "zero_gamma": 3852.47,
+   "net_gex": -1301879214.89
+  },
+  {
+   "date": "2026-12-12",
+   "close": 3673.0,
+   "call_wall": 4000.0,
+   "put_wall": 3500.4,
+   "zero_gamma": 3739.02,
+   "net_gex": -1204219017.65
+  },
+  {
+   "date": "2026-12-15",
+   "close": 3491.0,
+   "call_wall": 3279.93,
+   "put_wall": 3349.9,
+   "zero_gamma": 3292.67,
+   "net_gex": -98327176.15,
+   "volume": 0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 3439.0,
+   "call_wall": 3722.52,
+   "put_wall": 3349.99,
+   "zero_gamma": 3545.06,
+   "net_gex": -113349930.15,
+   "volume": 189566
+  },
+  {
+   "date": "2026-12-17",
+   "close": 3518.0,
+   "call_wall": 3818.45,
+   "put_wall": 3349.88,
+   "zero_gamma": 3581.78,
+   "net_gex": -98355674.45,
+   "volume": 109910
+  },
+  {
+   "date": "2026-12-18",
+   "close": 3653.0,
+   "call_wall": 4000.0,
+   "put_wall": 3337.03,
+   "zero_gamma": 3595.69,
+   "net_gex": -29253136.86,
+   "volume": 172609
+  },
+  {
+   "date": "2026-12-19",
+   "close": 3680.0,
+   "call_wall": 4000.0,
+   "put_wall": 3350.0,
+   "zero_gamma": 3652.13,
+   "net_gex": -16771658.93,
+   "volume": 192133
+  },
+  {
+   "date": "2026-12-22",
+   "close": 3678.0,
+   "call_wall": 4000.0,
+   "put_wall": 3350.0,
+   "zero_gamma": 3666.03,
+   "net_gex": -27450694.93,
+   "volume": 190551
+  },
+  {
+   "date": "2026-12-23",
+   "close": 3739.0,
+   "call_wall": 4000.32,
+   "put_wall": 3400.0,
+   "zero_gamma": 3727.21,
+   "net_gex": 35836115.85,
+   "volume": 276234
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "HO",
+ "label": "上证50股指",
+ "days": [
+  {
+   "date": "2026-12-09",
+   "close": 2820.32,
+   "call_wall": 2825.85,
+   "put_wall": 2719.23,
+   "zero_gamma": 2744.26,
+   "net_gex": 47639147134.07
+  },
+  {
+   "date": "2026-12-10",
+   "close": 2827.86,
+   "call_wall": 2840.76,
+   "put_wall": 2730.44,
+   "zero_gamma": 2753.26,
+   "net_gex": 53765663452.46
+  },
+  {
+   "date": "2026-12-11",
+   "close": 2799.54,
+   "call_wall": 2813.84,
+   "put_wall": 2736.34,
+   "zero_gamma": 2761.42,
+   "net_gex": 29738132936.93
+  },
+  {
+   "date": "2026-12-15",
+   "close": 2777.92,
+   "call_wall": 2801.86,
+   "put_wall": 2728.56,
+   "zero_gamma": 2751.01,
+   "net_gex": 23443695471.88,
+   "volume": 16125
+  },
+  {
+   "date": "2026-12-16",
+   "close": 2777.63,
+   "call_wall": 2801.42,
+   "put_wall": 2731.07,
+   "zero_gamma": 2753.38,
+   "net_gex": 22373678146.2,
+   "volume": 21612
+  },
+  {
+   "date": "2026-12-18",
+   "close": 2772.24,
+   "call_wall": 2800.91,
+   "put_wall": 2732.58,
+   "zero_gamma": 2755.83,
+   "net_gex": 14916768754.15,
+   "volume": 15823
+  },
+  {
+   "date": "2026-12-19",
+   "close": 2782.57,
+   "call_wall": 2804.2,
+   "put_wall": 2715.4,
+   "zero_gamma": 2745.86,
+   "net_gex": 15892508187.07,
+   "volume": 11361
+  },
+  {
+   "date": "2026-12-22",
+   "close": 2766.18,
+   "call_wall": 2806.32,
+   "put_wall": 2656.11,
+   "zero_gamma": 2746.55,
+   "net_gex": 12246401759.11,
+   "volume": 14088
+  },
+  {
+   "date": "2026-12-23",
+   "close": 2765.18,
+   "call_wall": 2799.61,
+   "put_wall": 2683.33,
+   "zero_gamma": 2725.22,
+   "net_gex": 19205795032.86,
+   "volume": 16716
+  }
+ ]
+}

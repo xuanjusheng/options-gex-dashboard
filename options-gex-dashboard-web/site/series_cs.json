@@ -1,0 +1,101 @@
+{
+ "id": "cs",
+ "label": "玉米淀粉",
+ "days": [
+  {
+   "date": "2026-12-09",
+   "close": 2391.0,
+   "call_wall": 2472.49,
+   "put_wall": 2400.09,
+   "zero_gamma": 2453.86,
+   "net_gex": -15775137419.82
+  },
+  {
+   "date": "2026-12-10",
+   "close": 2402.0,
+   "call_wall": 2468.95,
+   "put_wall": 2397.01,
+   "zero_gamma": 2446.09,
+   "net_gex": -7156127848.63
+  },
+  {
+   "date": "2026-12-11",
+   "close": 2383.0,
+   "call_wall": 2468.74,
+   "put_wall": 2396.79,
+   "zero_gamma": 2446.65,
+   "net_gex": -8477994092.45
+  },
+  {
+   "date": "2026-12-12",
+   "close": 2382.0,
+   "call_wall": 2466.99,
+   "put_wall": 2396.14,
+   "zero_gamma": 2445.88,
+   "net_gex": -7827888431.18
+  },
+  {
+   "date": "2026-12-15",
+   "close": 2399.0,
+   "call_wall": 2467.2,
+   "put_wall": 2397.18,
+   "zero_gamma": 2445.53,
+   "net_gex": -7494122722.84,
+   "volume": 0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 2402.0,
+   "call_wall": 2467.75,
+   "put_wall": 2397.16,
+   "zero_gamma": 2446.36,
+   "net_gex": -7628819528.39,
+   "volume": 163609
+  },
+  {
+   "date": "2026-12-17",
+   "close": 2408.0,
+   "call_wall": 2467.8,
+   "put_wall": 2397.14,
+   "zero_gamma": 2446.04,
+   "net_gex": -6873266109.81,
+   "volume": 63968
+  },
+  {
+   "date": "2026-12-18",
+   "close": 2388.0,
+   "call_wall": 2466.95,
+   "put_wall": 2396.67,
+   "zero_gamma": 2445.28,
+   "net_gex": -8021538769.93,
+   "volume": 138704
+  },
+  {
+   "date": "2026-12-19",
+   "close": 2396.0,
+   "call_wall": 2465.61,
+   "put_wall": 2395.7,
+   "zero_gamma": 2443.11,
+   "net_gex": -7570727126.26,
+   "volume": 72697
+  },
+  {
+   "date": "2026-12-22",
+   "close": 2386.0,
+   "call_wall": 2465.66,
+   "put_wall": 2395.54,
+   "zero_gamma": 2442.98,
+   "net_gex": -7850570307.46,
+   "volume": 40866
+  },
+  {
+   "date": "2026-12-23",
+   "close": 2381.0,
+   "call_wall": 2465.47,
+   "put_wall": 2395.06,
+   "zero_gamma": 2442.73,
+   "net_gex": -8091367167.89,
+   "volume": 67204
+  }
+ ]
+}

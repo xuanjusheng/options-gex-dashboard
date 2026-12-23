@@ -1,0 +1,101 @@
+{
+ "id": "eg",
+ "label": "乙二醇",
+ "days": [
+  {
+   "date": "2026-12-09",
+   "close": 5133.0,
+   "call_wall": 5531.1,
+   "put_wall": 5016.02,
+   "zero_gamma": 5267.61,
+   "net_gex": -11457746958.97
+  },
+  {
+   "date": "2026-12-10",
+   "close": 5154.0,
+   "call_wall": 5311.69,
+   "put_wall": 5015.17,
+   "zero_gamma": 5234.14,
+   "net_gex": -8035083170.12
+  },
+  {
+   "date": "2026-12-11",
+   "close": 5074.0,
+   "call_wall": 5290.69,
+   "put_wall": 5014.73,
+   "zero_gamma": 5099.82,
+   "net_gex": -10023226763.36
+  },
+  {
+   "date": "2026-12-12",
+   "close": 5001.0,
+   "call_wall": 5166.27,
+   "put_wall": 5012.79,
+   "zero_gamma": 5086.07,
+   "net_gex": -11404068768.04
+  },
+  {
+   "date": "2026-12-15",
+   "close": 4741.0,
+   "call_wall": 4431.67,
+   "put_wall": 4500.22,
+   "zero_gamma": 4447.99,
+   "net_gex": -1526918338.67,
+   "volume": 0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 4780.0,
+   "call_wall": 5192.5,
+   "put_wall": 4499.86,
+   "zero_gamma": 4824.27,
+   "net_gex": -1088533941.22,
+   "volume": 374026
+  },
+  {
+   "date": "2026-12-17",
+   "close": 4793.0,
+   "call_wall": 5200.0,
+   "put_wall": 4499.85,
+   "zero_gamma": 4827.78,
+   "net_gex": -1208938162.92,
+   "volume": 127584
+  },
+  {
+   "date": "2026-12-18",
+   "close": 5065.0,
+   "call_wall": 5500.0,
+   "put_wall": 4796.71,
+   "zero_gamma": 5020.96,
+   "net_gex": 953304809.91,
+   "volume": 217672
+  },
+  {
+   "date": "2026-12-19",
+   "close": 4966.0,
+   "call_wall": 5241.19,
+   "put_wall": 4500.0,
+   "zero_gamma": 4853.57,
+   "net_gex": -2421049428.52,
+   "volume": 328442
+  },
+  {
+   "date": "2026-12-22",
+   "close": 4954.0,
+   "call_wall": 5223.43,
+   "put_wall": 4500.0,
+   "zero_gamma": 4961.91,
+   "net_gex": -3423090142.39,
+   "volume": 161283
+  },
+  {
+   "date": "2026-12-23",
+   "close": 5056.0,
+   "call_wall": 5500.0,
+   "put_wall": 4800.14,
+   "zero_gamma": 5087.9,
+   "net_gex": 86801353.46,
+   "volume": 549520
+  }
+ ]
+}

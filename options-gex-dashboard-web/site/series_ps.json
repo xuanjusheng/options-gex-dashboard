@@ -1,0 +1,68 @@
+{
+ "id": "ps",
+ "label": "多晶硅",
+ "days": [
+  {
+   "date": "2026-12-11",
+   "close": 31580.0,
+   "call_wall": 33530.08,
+   "put_wall": 29980.39,
+   "zero_gamma": 31874.96,
+   "net_gex": 41184046.9
+  },
+  {
+   "date": "2026-12-15",
+   "close": 32300.0,
+   "call_wall": 33518.19,
+   "put_wall": 29827.75,
+   "zero_gamma": 32650.03,
+   "net_gex": 187748042.83,
+   "volume": 24433
+  },
+  {
+   "date": "2026-12-16",
+   "close": 33460.0,
+   "call_wall": 33524.4,
+   "put_wall": 34321.77,
+   "zero_gamma": 34149.22,
+   "net_gex": 334736408.81,
+   "volume": 101862
+  },
+  {
+   "date": "2026-12-18",
+   "close": 33800.0,
+   "call_wall": 34998.45,
+   "put_wall": 36781.11,
+   "zero_gamma": 36533.71,
+   "net_gex": 388258858.5,
+   "volume": 69138
+  },
+  {
+   "date": "2026-12-19",
+   "close": 35400.0,
+   "call_wall": 35006.3,
+   "put_wall": 34350.85,
+   "zero_gamma": 34493.75,
+   "net_gex": 371085145.74,
+   "volume": 107436
+  },
+  {
+   "date": "2026-12-22",
+   "close": 34925.0,
+   "call_wall": 35005.17,
+   "put_wall": 34343.43,
+   "zero_gamma": 34536.77,
+   "net_gex": 312031338.42,
+   "volume": 115315
+  },
+  {
+   "date": "2026-12-23",
+   "close": 34785.0,
+   "call_wall": 35007.41,
+   "put_wall": 31688.7,
+   "zero_gamma": 33200.7,
+   "net_gex": 328089080.38,
+   "volume": 81441
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "SH",
+ "label": "烧碱",
+ "days": [
+  {
+   "date": "2026-12-09",
+   "close": 1585.0,
+   "call_wall": 1601.76,
+   "put_wall": 1548.78,
+   "zero_gamma": 1578.83,
+   "net_gex": 12650120095.09
+  },
+  {
+   "date": "2026-12-10",
+   "close": 1526.0,
+   "call_wall": 1660.0,
+   "put_wall": 1486.02,
+   "zero_gamma": 1575.96,
+   "net_gex": -232124324.23
+  },
+  {
+   "date": "2026-12-11",
+   "close": 1489.0,
+   "call_wall": 1606.96,
+   "put_wall": 1487.35,
+   "zero_gamma": 1556.05,
+   "net_gex": -533709486.12
+  },
+  {
+   "date": "2026-12-12",
+   "close": 1475.0,
+   "call_wall": 1606.22,
+   "put_wall": 1480.43,
+   "zero_gamma": 1547.61,
+   "net_gex": -527546637.25
+  },
+  {
+   "date": "2026-12-15",
+   "close": 1468.0,
+   "call_wall": 1606.26,
+   "put_wall": 1458.0,
+   "zero_gamma": 1541.42,
+   "net_gex": -332515686.85,
+   "volume": 0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 1488.0,
+   "call_wall": 1605.78,
+   "put_wall": 1340.0,
+   "zero_gamma": 1540.66,
+   "net_gex": -411545010.42,
+   "volume": 495659
+  },
+  {
+   "date": "2026-12-17",
+   "close": 1491.0,
+   "call_wall": 1601.09,
+   "put_wall": 1464.38,
+   "zero_gamma": 1543.22,
+   "net_gex": -264141570.24,
+   "volume": 127898
+  },
+  {
+   "date": "2026-12-18",
+   "close": 1479.0,
+   "call_wall": 1605.65,
+   "put_wall": 1340.0,
+   "zero_gamma": 1540.48,
+   "net_gex": -296536852.07,
+   "volume": 190404
+  },
+  {
+   "date": "2026-12-19",
+   "close": 1523.0,
+   "call_wall": 1600.59,
+   "put_wall": 1462.17,
+   "zero_gamma": 1540.4,
+   "net_gex": 227658414.15,
+   "volume": 193176
+  },
+  {
+   "date": "2026-12-22",
+   "close": 1524.0,
+   "call_wall": 1600.51,
+   "put_wall": 1396.53,
+   "zero_gamma": 1518.37,
+   "net_gex": 284960100.4,
+   "volume": 121233
+  },
+  {
+   "date": "2026-12-23",
+   "close": 1526.0,
+   "call_wall": 1600.47,
+   "put_wall": 1395.12,
+   "zero_gamma": 1517.69,
+   "net_gex": 312455588.42,
+   "volume": 154240
+  }
+ ]
+}

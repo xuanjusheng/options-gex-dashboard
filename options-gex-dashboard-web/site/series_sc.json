@@ -1,0 +1,101 @@
+{
+ "id": "sc",
+ "label": "原油",
+ "days": [
+  {
+   "date": "2026-12-09",
+   "close": 581.9,
+   "call_wall": 640.0,
+   "put_wall": 549.48,
+   "zero_gamma": 586.36,
+   "net_gex": -299057532.78
+  },
+  {
+   "date": "2026-12-10",
+   "close": 580.4,
+   "call_wall": 601.98,
+   "put_wall": 549.57,
+   "zero_gamma": 586.01,
+   "net_gex": -896431883.01
+  },
+  {
+   "date": "2026-12-11",
+   "close": 558.2,
+   "call_wall": 603.15,
+   "put_wall": 550.0,
+   "zero_gamma": 577.77,
+   "net_gex": -1675096576.2
+  },
+  {
+   "date": "2026-12-12",
+   "close": 547.6,
+   "call_wall": 600.0,
+   "put_wall": 500.59,
+   "zero_gamma": 570.09,
+   "net_gex": -3165912878.26
+  },
+  {
+   "date": "2026-12-15",
+   "close": 545.5,
+   "call_wall": 492.25,
+   "put_wall": 501.48,
+   "zero_gamma": 494.73,
+   "net_gex": -3880132406.17,
+   "volume": 0
+  },
+  {
+   "date": "2026-12-16",
+   "close": 538.8,
+   "call_wall": 534.17,
+   "put_wall": 501.63,
+   "zero_gamma": 516.21,
+   "net_gex": -4902231663.13,
+   "volume": 112046
+  },
+  {
+   "date": "2026-12-17",
+   "close": 559.1,
+   "call_wall": 602.84,
+   "put_wall": 549.67,
+   "zero_gamma": 585.07,
+   "net_gex": 3519774422.18,
+   "volume": 65779
+  },
+  {
+   "date": "2026-12-18",
+   "close": 582.8,
+   "call_wall": 600.06,
+   "put_wall": 549.67,
+   "zero_gamma": 571.25,
+   "net_gex": 3010289179.43,
+   "volume": 51704
+  },
+  {
+   "date": "2026-12-19",
+   "close": 587.4,
+   "call_wall": 600.07,
+   "put_wall": 549.6,
+   "zero_gamma": 571.37,
+   "net_gex": 2023011127.46,
+   "volume": 61209
+  },
+  {
+   "date": "2026-12-22",
+   "close": 577.9,
+   "call_wall": 600.15,
+   "put_wall": 549.59,
+   "zero_gamma": 575.8,
+   "net_gex": -657053725.28,
+   "volume": 53845
+  },
+  {
+   "date": "2026-12-23",
+   "close": 598.0,
+   "call_wall": 650.0,
+   "put_wall": 547.23,
+   "zero_gamma": 588.43,
+   "net_gex": 5667138143.76,
+   "volume": 82000
+  }
+ ]
+}
