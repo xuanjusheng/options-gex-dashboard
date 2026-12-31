@@ -133,12 +133,6 @@
    "code": "j2705"
   },
   {
-   "id": "fu",
-   "label": "燃油",
-   "kind": "futures",
-   "code": "fu2703"
-  },
-  {
    "id": "zn",
    "label": "沪锌",
    "kind": "futures",
